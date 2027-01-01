@@ -1,0 +1,138 @@
+{
+  "episode": "Short 04",
+  "title": "How $500/mo Turns Into $1 Million (The Real Timeline)",
+  "monthly_contribution": 500.0,
+  "annual_return_pct": 8.0,
+  "compounding": "monthly",
+  "featured_milestones": [
+    {
+      "milestone": 100000,
+      "label": "$100K",
+      "month": 128,
+      "years_exact": 10.67,
+      "years_floor": 10,
+      "rem_months": 8,
+      "contributed": 64000.0,
+      "gains": 36561.53
+    },
+    {
+      "milestone": 250000,
+      "label": "$250K",
+      "month": 221,
+      "years_exact": 18.42,
+      "years_floor": 18,
+      "rem_months": 5,
+      "contributed": 110500.0,
+      "gains": 140185.46
+    },
+    {
+      "milestone": 500000,
+      "label": "$500K",
+      "month": 307,
+      "years_exact": 25.58,
+      "years_floor": 25,
+      "rem_months": 7,
+      "contributed": 153500.0,
+      "gains": 348223.37
+    },
+    {
+      "milestone": 750000,
+      "label": "$750K",
+      "month": 361,
+      "years_exact": 30.08,
+      "years_floor": 30,
+      "rem_months": 1,
+      "contributed": 180500.0,
+      "gains": 570147.59
+    },
+    {
+      "milestone": 1000000,
+      "label": "$1M",
+      "month": 401,
+      "years_exact": 33.42,
+      "years_floor": 33,
+      "rem_months": 5,
+      "contributed": 200500.0,
+      "gains": 801516.23
+    }
+  ],
+  "increments_100k": [
+    {
+      "label": "$100K",
+      "delta_months": 128,
+      "delta_years": 10.67,
+      "cumulative_years": 10.67
+    },
+    {
+      "label": "$200K",
+      "delta_months": 68,
+      "delta_years": 5.67,
+      "cumulative_years": 16.33
+    },
+    {
+      "label": "$300K",
+      "delta_months": 47,
+      "delta_years": 3.92,
+      "cumulative_years": 20.25
+    },
+    {
+      "label": "$400K",
+      "delta_months": 35,
+      "delta_years": 2.92,
+      "cumulative_years": 23.17
+    },
+    {
+      "label": "$500K",
+      "delta_months": 29,
+      "delta_years": 2.42,
+      "cumulative_years": 25.58
+    },
+    {
+      "label": "$600K",
+      "delta_months": 24,
+      "delta_years": 2.0,
+      "cumulative_years": 27.58
+    },
+    {
+      "label": "$700K",
+      "delta_months": 21,
+      "delta_years": 1.75,
+      "cumulative_years": 29.33
+    },
+    {
+      "label": "$800K",
+      "delta_months": 18,
+      "delta_years": 1.5,
+      "cumulative_years": 30.83
+    },
+    {
+      "label": "$900K",
+      "delta_months": 17,
+      "delta_years": 1.42,
+      "cumulative_years": 32.25
+    },
+    {
+      "label": "$1M",
+      "delta_months": 14,
+      "delta_years": 1.17,
+      "cumulative_years": 33.42
+    }
+  ],
+  "at_1m": {
+    "milestone": 1000000,
+    "month": 401,
+    "years_exact": 33.42,
+    "years_floor": 33,
+    "rem_months": 5,
+    "balance": 1002016.23,
+    "contributed": 200500.0,
+    "gains": 801516.23,
+    "gains_pct": 80.0
+  },
+  "double_to_1000_mo_years": 25.58,
+  "first_100k_years": 10.67,
+  "last_100k_years": 1.17,
+  "last_500k_years": 7.83,
+  "first_500k_years": 25.58,
+  "disclaimer": "Hypothetical 8% nominal annual return compounded monthly with consistent $500/mo contributions; returns are not guaranteed and exclude taxes/inflation. Educational only, not financial advice."
+}

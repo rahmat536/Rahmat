@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>The Wealth Desk — Short 04 (9:16 Golden Ascent)</title>
+  <style>
+    html, body { margin: 0; padding: 0; overflow: hidden; background: #070c18; width: 1080px; height: 1920px; }
+    #wrap { position: relative; width: 1080px; height: 1920px; }
+    canvas { position: absolute; top: 0; left: 0; width: 1080px; height: 1920px; display: block; }
+  </style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="gl" width="1080" height="1920"></canvas>
+    <canvas id="hud" width="1080" height="1920"></canvas>
+  </div>
+  <script type="module">
+    import * as THREE from '../node_modules/three/build/three.module.js';
+    import { buildAtrium } from './atrium.js';
+    import { updateS04HUD } from './hud_s04.js';
+
+    const W = 1080, H = 1920;
+    const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('gl'), antialias: true, preserveDrawingBuffer: true });
+    renderer.setSize(W, H, false);
+    renderer.setPixelRatio(1);
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.15;
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x0a1326);
+    scene.fog = new THREE.FogExp2(0x0a1326, 0.042);
+
+    const camera = new THREE.PerspectiveCamera(48, W / H, 0.1, 80);
+    scene.add(new THREE.HemisphereLight(0xfde68a, 0x0f172a, 0.72));
+
+    const timeline = await fetch('../timeline.json').then((r) => r.json());
+    const atrium = buildAtrium(scene);
+    const hudCtx = document.getElementById('hud').getContext('2d');
+
+    const CAMS = {
+      atrium_rise:   { pos: [0.0, 4.3, 14.5],  look: [0.0, 4.4, -0.4] },
+      step_100k:     { pos: [-2.4, 2.3, 8.2],  look: [-1.4, 1.8, 0.3] },
+      spiral_500k:   { pos: [0.2, 4.1, 11.4],  look: [0.0, 3.6, -0.4] },
+      summit_reveal: { pos: [1.6, 5.4, 14.2],  look: [0.65, 5.6, -1.0] },
+      speed_compare: { pos: [-0.4, 4.8, 16.0], look: [0.0, 5.2, -0.5] },
+      hero_crown:    { pos: [0.0, 5.0, 17.0],  look: [0.0, 5.5, -0.4] },
+    };
+
+    const lerp3 = (a, b, k) => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
+    function getSeg(t) {
+      for (const s of timeline.segments) if (t >= s.start && t <= s.end + 0.16) return s;
+      let last = timeline.segments[0];
+      for (const s of timeline.segments) if (t >= s.start) last = s;
+      return last;
+    }
+
+    window.renderFrame = function (frameIdx) {
+      const fps = timeline.fps || 24;
+      const t = frameIdx / fps;
+      const seg = getSeg(t);
+      const beat = seg ? seg.beat : 'hook';
+      const beatProg = seg ? Math.max(0, Math.min(1, (t - seg.start) / Math.max(0.4, (seg.end - seg.start) * 0.6))) : 0;
+
+      const cur = CAMS[seg?.camera] || CAMS.atrium_rise;
+      const prevIdx = Math.max(0, timeline.segments.indexOf(seg) - 1);
+      const prev = CAMS[timeline.segments[prevIdx]?.camera] || cur;
+      const k = seg && t - seg.start < 0.85 ? 1 - Math.pow(1 - (t - seg.start) / 0.85, 3) : 1;
+      const p = lerp3(prev.pos, cur.pos, k);
+      const l = lerp3(prev.look, cur.look, k);
+
+      camera.position.set(p[0] + Math.sin(t * 0.55) * 0.25, p[1] + Math.cos(t * 0.45) * 0.08, p[2]);
+      camera.lookAt(l[0], l[1], l[2]);
+
+      atrium.update(t, beat, beatProg);
+      renderer.render(scene, camera);
+      updateS04HUD(hudCtx, W, H, t, timeline, seg, beatProg);
+      return true;
+    };
+
+    window.getTotalFrames = () => timeline.total_frames;
+    window.sceneReady = true;
+    window.renderFrame(15);
+  </script>
+</body>
+</html>
