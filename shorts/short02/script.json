@@ -1,0 +1,108 @@
+{
+  "episode": "Short 02",
+  "title": "Got a $3,000 Raise? Do THIS Before Spending a Dollar",
+  "theme": "Split-Reality Glass Penthouse & Sunlit Sky-Gallery",
+  "aspect": "9:16",
+  "resolution": [1080, 1920],
+  "fps": 24,
+  "hosts": {
+    "maya": {
+      "name": "Maya",
+      "role": "Host · Wealth Analyst",
+      "voice": "en-US-AvaMultilingualNeural",
+      "rate": "+6%",
+      "pitch": "+0Hz",
+      "color": "#34d399",
+      "avatar": "assets/host_maya.jpg"
+    },
+    "elena": {
+      "name": "Elena",
+      "role": "Behavioral Finance",
+      "voice": "en-US-EmmaMultilingualNeural",
+      "rate": "+7%",
+      "pitch": "+0Hz",
+      "color": "#fb923c",
+      "avatar": "assets/host_elena.jpg"
+    },
+    "vikram": {
+      "name": "Vikram",
+      "role": "Veteran Investor",
+      "voice": "en-US-BrianMultilingualNeural",
+      "rate": "+5%",
+      "pitch": "-1Hz",
+      "color": "#fbbf24",
+      "avatar": "assets/host_vikram.jpg"
+    },
+    "aarav": {
+      "name": "Aarav",
+      "role": "Market Strategist",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+7%",
+      "pitch": "+0Hz",
+      "color": "#60a5fa",
+      "avatar": "assets/host_aarav.jpg"
+    }
+  },
+  "lines": [
+    {
+      "id": "l1_hook",
+      "beat": "hook",
+      "speaker": "maya",
+      "text": "Got a three-thousand-dollar monthly raise? Stop — do this before you spend a single dollar.",
+      "pause_after": 0.28,
+      "caption_chunks": [
+        "Got a $3,000/mo raise?",
+        "Stop — do THIS before spending $1."
+      ]
+    },
+    {
+      "id": "l2_creep",
+      "beat": "creep",
+      "speaker": "elena",
+      "text": "Here's how raises vanish in ninety days. Twelve hundred more in rent. Seven-fifty for a nicer car. Five-fifty on dining and upgrades. Suddenly you're burning twenty-five hundred — leaving just five hundred invested.",
+      "pause_after": 0.30,
+      "caption_chunks": [
+        "Here's how raises vanish in 90 days:",
+        "-$1,200 rent · -$750 car · -$550 dining",
+        "$2,500 burned — only $500 invested."
+      ]
+    },
+    {
+      "id": "l3_rule",
+      "beat": "split",
+      "speaker": "maya",
+      "text": "Flip it with the fifty-percent raise rule. Upgrade your life with fifteen hundred, guilt-free. Auto-invest the other fifteen hundred on payday — before your brain resets.",
+      "pause_after": 0.32,
+      "caption_chunks": [
+        "Use the 50% Raise Rule:",
+        "$1,500/mo guilt-free upgrades",
+        "$1,500/mo auto-invested on payday."
+      ]
+    },
+    {
+      "id": "l4_math",
+      "beat": "payoff",
+      "speaker": "vikram",
+      "text": "At eight percent compounded monthly, that five-hundred-dollar creep path hits four-seventy-nine grand in twenty-five years. The fifty-percent rule? One point four-four million. That's a nine-hundred-fifty-seven-thousand-dollar gap — from the exact same raise.",
+      "pause_after": 0.32,
+      "caption_chunks": [
+        "At 8% monthly compounding (25 yrs):",
+        "Creep ($500/mo): $478,683",
+        "50% Rule ($1,500/mo): $1,436,050",
+        "+$957,367 gap — SAME raise!"
+      ]
+    },
+    {
+      "id": "l5_cta",
+      "beat": "cta",
+      "speaker": "aarav",
+      "text": "Same paycheck. Two completely different lives. Split your next raise in half — and subscribe to The Wealth Desk for weekly money math.",
+      "pause_after": 0.65,
+      "caption_chunks": [
+        "Same paycheck. Two different lives.",
+        "Split your next raise in half —",
+        "Subscribe to The Wealth Desk."
+      ]
+    }
+  ]
+}
