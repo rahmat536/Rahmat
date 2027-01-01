@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>The Wealth Desk — Short 03 (9:16 VS-Showdown)</title>
+  <style>
+    html, body { margin: 0; padding: 0; overflow: hidden; background: #07080d; width: 1080px; height: 1920px; }
+    #wrap { position: relative; width: 1080px; height: 1920px; }
+    canvas { position: absolute; top: 0; left: 0; width: 1080px; height: 1920px; display: block; }
+  </style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="gl" width="1080" height="1920"></canvas>
+    <canvas id="hud" width="1080" height="1920"></canvas>
+  </div>
+  <script type="module">
+    import * as THREE from '../node_modules/three/build/three.module.js';
+    import { buildArena } from './arena.js';
+    import { updateShortHUD } from './hud_short.js';
+
+    const W = 1080, H = 1920;
+    const glCanvas = document.getElementById('gl');
+    const hudCanvas = document.getElementById('hud');
+    const hudCtx = hudCanvas.getContext('2d');
+
+    const renderer = new THREE.WebGLRenderer({ canvas: glCanvas, antialias: true, preserveDrawingBuffer: true });
+    renderer.setSize(W, H, false);
+    renderer.setPixelRatio(1);
+    renderer.shadowMap.enabled = true;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.18;
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x090b12);
+    scene.fog = new THREE.FogExp2(0x090b12, 0.055);
+
+    const camera = new THREE.PerspectiveCamera(48, W / H, 0.1, 60);
+    const ambient = new THREE.HemisphereLight(0xdbeafe, 0x1a0b12, 0.65);
+    scene.add(ambient);
+
+    const timeline = await fetch('../timeline.json').then((r) => r.json());
+    const arena = buildArena(scene);
+
+    // Dynamic vertical VS camera choreography
+    const CAMS = {
+      clash_slam:         { pos: [0.0, 2.3, 13.0],  look: [0.0, 2.5, 0.0] },
+      orbit_right_market: { pos: [2.8, 2.7, 9.2],   look: [1.35, 2.45, 0.0] },
+      whip_left_card:     { pos: [-2.8, 2.9, 9.4],  look: [-1.35, 2.65, 0.0] },
+      overhead_duel:      { pos: [0.0, 5.2, 12.8],  look: [0.0, 2.4, -0.6] },
+      three_pillars:      { pos: [0.0, 3.0, 13.6],  look: [0.0, 2.5, -1.4] },
+      hero_pullback:      { pos: [0.0, 2.6, 14.2],  look: [0.0, 2.5, -0.3] },
+    };
+
+    function lerp3(a, b, k) {
+      return [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
+    }
+
+    function getSeg(t) {
+      for (const s of timeline.segments) {
+        if (t >= s.start && t <= s.end + 0.16) return s;
+      }
+      let last = timeline.segments[0];
+      for (const s of timeline.segments) if (t >= s.start) last = s;
+      return last;
+    }
+
+    window.renderFrame = function (frameIdx) {
+      const fps = timeline.fps || 24;
+      const t = frameIdx / fps;
+      const seg = getSeg(t);
+      const beat = seg ? seg.beat : 'hook';
+      const beatProg = seg ? Math.max(0, Math.min(1, (t - seg.start) / Math.max(0.4, (seg.end - seg.start) * 0.6))) : 0;
+      const energy = timeline.energy?.[Math.min(timeline.energy.length - 1, Math.max(0, frameIdx))] || 0.2;
+
+      const curPreset = CAMS[seg?.camera] || CAMS.clash_slam;
+      const prevIdx = Math.max(0, timeline.segments.indexOf(seg) - 1);
+      const prevPreset = CAMS[timeline.segments[prevIdx]?.camera] || curPreset;
+      const transK = seg && t - seg.start < 0.72 ? 1 - Math.pow(1 - (t - seg.start) / 0.72, 3) : 1;
+
+      const p = lerp3(prevPreset.pos, curPreset.pos, transK);
+      const l = lerp3(prevPreset.look, curPreset.look, transK);
+
+      // Micro camera shake on flash / impact hits!
+      let shake = 0;
+      if (seg && seg.flash && t - seg.start < 0.32) shake = (1 - (t - seg.start) / 0.32) * 0.16;
+      const impT = timeline.events?.impact_time;
+      if (impT != null && t >= impT && t - impT < 0.36) shake = Math.max(shake, (1 - (t - impT) / 0.36) * 0.22);
+
+      camera.position.set(
+        p[0] + Math.sin(t * 0.7) * 0.22 + Math.sin(t * 70) * shake,
+        p[1] + Math.cos(t * 0.6) * 0.08 + Math.cos(t * 62) * shake,
+        p[2]
+      );
+      camera.lookAt(l[0], l[1], l[2]);
+
+      arena.update(t, beat, beatProg, energy, impT);
+      renderer.render(scene, camera);
+      updateShortHUD(hudCtx, W, H, t, timeline, seg, beatProg);
+      return true;
+    };
+
+    window.getTotalFrames = () => timeline.total_frames;
+    window.sceneReady = true;
+    window.renderFrame(15);
+  </script>
+</body>
+</html>
