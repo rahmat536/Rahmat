@@ -1,0 +1,60 @@
+[
+  {
+    "id": "m01_hook",
+    "speaker": "maya",
+    "beat": "hook",
+    "camera": "atrium_rise",
+    "flash": "gold",
+    "sfx": "chime_low",
+    "pause_after": 0.20,
+    "text": "How long does five hundred dollars a month actually take to hit one million dollars? Wait until you see the last jump."
+  },
+  {
+    "id": "m02_first100k",
+    "speaker": "aarav",
+    "beat": "first_100k",
+    "camera": "step_100k",
+    "sfx": "chime_1",
+    "pause_after": 0.20,
+    "text": "At eight percent a year, your first hundred grand is a brutal slog — ten years and eight months. Most people quit right here."
+  },
+  {
+    "id": "m03_climb500k",
+    "speaker": "elena",
+    "beat": "climb_500k",
+    "camera": "spiral_500k",
+    "sfx": "chime_2",
+    "pause_after": 0.20,
+    "text": "Then compounding wakes up. Two hundred fifty grand arrives at eighteen point four years — and half a million hits at twenty-five point six."
+  },
+  {
+    "id": "m04_summit1m",
+    "speaker": "vikram",
+    "beat": "summit_1m",
+    "camera": "summit_reveal",
+    "flash": "gold",
+    "sfx": "summit_boom",
+    "pause_after": 0.22,
+    "text": "Now watch this. That second half-million takes just seven point eight years — landing at one million dollars in thirty-three point four years."
+  },
+  {
+    "id": "m05_twist",
+    "speaker": "maya",
+    "beat": "speed_twist",
+    "camera": "speed_compare",
+    "sfx": "chime_3",
+    "pause_after": 0.20,
+    "text": "Your first hundred grand took ten point seven years. Your last hundred grand took fourteen months — and eighty percent of your million is pure compounding."
+  },
+  {
+    "id": "m06_verdict",
+    "speaker": "vikram",
+    "beat": "verdict_cta",
+    "camera": "hero_crown",
+    "flash": "gold",
+    "sfx": "summit_chime",
+    "cta": true,
+    "pause_after": 0.50,
+    "text": "Discipline builds the first hundred grand. Time builds the rest. Subscribe to The Wealth Desk for weekly money math."
+  }
+]
