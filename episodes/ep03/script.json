@@ -1,0 +1,85 @@
+[
+  {
+    "id": "line_01",
+    "speaker": "maya",
+    "emotion": "curious",
+    "screen_mode": "hook",
+    "pause_after": 0.28,
+    "camera": "wide",
+    "text": "Okay quick question — if you finance a forty-eight thousand dollar car, what does it actually cost you?"
+  },
+  {
+    "id": "line_02",
+    "speaker": "aarav",
+    "emotion": "knowing",
+    "screen_mode": "loan_breakdown",
+    "pause_after": 0.26,
+    "camera": "aarav_cu",
+    "text": "Well, with three grand down at six percent over six years, you're looking at roughly seven hundred fifty bucks a month. And in six years? It's worth about twenty-one thousand six hundred."
+  },
+  {
+    "id": "line_03",
+    "speaker": "elena",
+    "emotion": "warm",
+    "screen_mode": "depreciation",
+    "pause_after": 0.28,
+    "camera": "elena_cu",
+    "text": "Ooh, that's painful. Because the car feels brand new for six months, then the payment just becomes background noise — while twenty-six grand quietly evaporates."
+  },
+  {
+    "id": "line_04",
+    "speaker": "vikram",
+    "emotion": "confident",
+    "screen_mode": "compounding_bars",
+    "drop_coin": true,
+    "pause_after": 0.30,
+    "camera": "vikram_cu",
+    "text": "Now flip it. Invest that same seven hundred fifty a month at eight percent. In ten years, it's one hundred thirty-seven thousand. Twenty years? Four hundred forty-two thousand."
+  },
+  {
+    "id": "line_05",
+    "speaker": "maya",
+    "emotion": "amazed",
+    "screen_mode": "compounding_bars",
+    "pause_after": 0.24,
+    "camera": "maya_cu",
+    "text": "Wait — what happens if someone stays on that car-payment treadmill for thirty years?"
+  },
+  {
+    "id": "line_06",
+    "speaker": "vikram",
+    "emotion": "warm_proud",
+    "screen_mode": "million_reveal",
+    "pause_after": 0.30,
+    "camera": "wide_push",
+    "text": "One point one two million dollars. Even skipping just one six-year car note grows to four hundred sixty-eight grand by year thirty."
+  },
+  {
+    "id": "line_07",
+    "speaker": "elena",
+    "emotion": "warm",
+    "screen_mode": "rule_card",
+    "pause_after": 0.26,
+    "camera": "elena_cu",
+    "text": "You don't have to drive a beater forever. Just keep a reliable car four extra years and let the market buy your freedom first."
+  },
+  {
+    "id": "line_08",
+    "speaker": "aarav",
+    "emotion": "energetic",
+    "screen_mode": "cta",
+    "cta": true,
+    "pause_after": 0.35,
+    "camera": "cta_direct",
+    "text": "If that math just saved you a car payment, hit like and subscribe to The Wealth Desk right now — and drop your dream car versus index fund number in the comments."
+  },
+  {
+    "id": "line_09",
+    "speaker": "maya",
+    "emotion": "warm",
+    "screen_mode": "cta",
+    "pause_after": 0.80,
+    "camera": "wide",
+    "text": "Your future self is already thanking you. See you on the next episode!"
+  }
+]
