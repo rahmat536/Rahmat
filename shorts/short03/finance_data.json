@@ -1,0 +1,61 @@
+{
+  "episode": "Short 03",
+  "title": "22% Credit Card vs 8% Index Fund \u2014 NOT EVEN CLOSE!",
+  "principal": 10000.0,
+  "rates": {
+    "credit_card_apr_pct": 22.0,
+    "credit_card_effective_apy_pct": 24.36,
+    "index_fund_annual_pct": 8.0,
+    "index_fund_effective_apy_pct": 8.3,
+    "mortgage_apr_pct": 3.5,
+    "guaranteed_spread_pct": 14.0,
+    "rule_threshold_pct": 6.0
+  },
+  "doubling_time_years": {
+    "credit_card_22pct": 3.18,
+    "index_fund_8pct": 8.69
+  },
+  "horizons_10k_compounded_monthly": {
+    "1y": {
+      "years": 1,
+      "credit_card_22pct": 12435.97,
+      "index_fund_8pct": 10830.0,
+      "mortgage_3_5pct": 10355.67,
+      "cc_minus_market_gap": 1605.97
+    },
+    "3y": {
+      "years": 3,
+      "credit_card_22pct": 19232.62,
+      "index_fund_8pct": 12702.37,
+      "mortgage_3_5pct": 11105.41,
+      "cc_minus_market_gap": 6530.25
+    },
+    "5y": {
+      "years": 5,
+      "credit_card_22pct": 29743.88,
+      "index_fund_8pct": 14898.46,
+      "mortgage_3_5pct": 11909.43,
+      "cc_minus_market_gap": 14845.42
+    },
+    "10y": {
+      "years": 10,
+      "credit_card_22pct": 88469.83,
+      "index_fund_8pct": 22196.4,
+      "mortgage_3_5pct": 14183.45,
+      "cc_minus_market_gap": 66273.43
+    }
+  },
+  "summary_callouts": {
+    "5y_cc": "$29,744",
+    "5y_mkt": "$14,898",
+    "5y_mtg": "$11,909",
+    "5y_gap": "$14,845",
+    "10y_cc": "$88,470",
+    "10y_mkt": "$22,196",
+    "10y_mtg": "$14,183",
+    "10y_gap": "$66,273",
+    "cc_double_yrs": "3.2",
+    "mkt_double_yrs": "8.7"
+  },
+  "disclaimer": "Illustrative compounding on $10,000 assuming monthly compounding and no payments/withdrawals; 8% market returns are hypothetical long-term averages, not guaranteed. Educational only, not financial advice."
+}

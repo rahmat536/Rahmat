@@ -1,0 +1,61 @@
+[
+  {
+    "id": "s01_hook",
+    "speaker": "aarav",
+    "beat": "hook",
+    "camera": "clash_slam",
+    "flash": "gold",
+    "sfx": "boom",
+    "pause_after": 0.22,
+    "text": "Twenty-two percent credit card debt versus an eight percent index fund — it's not even close."
+  },
+  {
+    "id": "s02_steelman",
+    "speaker": "maya",
+    "beat": "market_steelman",
+    "camera": "orbit_right_market",
+    "sfx": "whoosh_up",
+    "pause_after": 0.22,
+    "text": "Look, the index fund is a wealth machine. Put ten grand in at eight percent, and it grows to fourteen thousand nine hundred in five years — and twenty-two thousand two hundred in ten."
+  },
+  {
+    "id": "s03_but_pivot",
+    "speaker": "aarav",
+    "beat": "card_pivot",
+    "camera": "whip_left_card",
+    "flash": "crimson",
+    "sfx": "thunder_zap",
+    "pause_after": 0.20,
+    "text": "BUT a twenty-two percent credit card is a financial hurricane. With monthly compounding, that same ten grand rockets to nearly thirty grand in five years — and eighty-eight thousand four hundred seventy in ten."
+  },
+  {
+    "id": "s04_mechanics",
+    "speaker": "vikram",
+    "beat": "duel_collision",
+    "camera": "overhead_duel",
+    "sfx": "slam",
+    "impact_burst": true,
+    "pause_after": 0.22,
+    "text": "The market doubles your money every eight point seven years — and it's never guaranteed. Your card doubles your debt every three point two years, guaranteed. That's a sixty-six thousand dollar ten-year gap."
+  },
+  {
+    "id": "s05_six_pct_rule",
+    "speaker": "elena",
+    "beat": "three_bar_rule",
+    "camera": "three_pillars",
+    "sfx": "whoosh_up",
+    "pause_after": 0.22,
+    "text": "Use the six percent rule. Three point five percent mortgage? Invest the cash. Above six percent — especially twenty-two? Crush the debt first."
+  },
+  {
+    "id": "s06_verdict",
+    "speaker": "vikram",
+    "beat": "verdict_cta",
+    "camera": "hero_pullback",
+    "flash": "gold",
+    "sfx": "boom_chime",
+    "cta": true,
+    "pause_after": 0.55,
+    "text": "The market builds wealth slowly. Credit card interest destroys it relentlessly. Pay the card wins — subscribe to The Wealth Desk."
+  }
+]
