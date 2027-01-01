@@ -1,0 +1,79 @@
+{
+  "episode": "Ep. 03",
+  "title": "The $48,000 Car Payment Mistake (Opportunity Cost Math)",
+  "assumptions": {
+    "car_price": 48000.0,
+    "monthly_payment": 750.0,
+    "annual_return_pct": 8.0,
+    "compounding": "monthly",
+    "note": "Historical nominal S&P 500 benchmark (~8% real/conservative long-term assumption); educational only, not guaranteed returns or financial advice."
+  },
+  "auto_loan_context": {
+    "example_down_payment": 3000.0,
+    "example_financed_amount": 45000.0,
+    "example_apr_pct": 6.0,
+    "example_term_months": 72,
+    "example_monthly_payment": 745.78,
+    "simple_750x72_total_paid": 54000.0,
+    "est_resale_value_6y_at_45pct": 21600.0,
+    "est_depreciation_loss_6y": 26400.0
+  },
+  "invest_750_monthly_at_8pct": {
+    "5y": {
+      "years": 5,
+      "months": 60,
+      "contributed": 45000.0,
+      "future_value": 55107.64,
+      "gains": 10107.64
+    },
+    "10y": {
+      "years": 10,
+      "months": 120,
+      "contributed": 90000.0,
+      "future_value": 137209.53,
+      "gains": 47209.53
+    },
+    "20y": {
+      "years": 20,
+      "months": 240,
+      "contributed": 180000.0,
+      "future_value": 441765.31,
+      "gains": 261765.31
+    },
+    "30y": {
+      "years": 30,
+      "months": 360,
+      "contributed": 270000.0,
+      "future_value": 1117769.59,
+      "gains": 847769.59
+    }
+  },
+  "one_six_year_note_then_stop": {
+    "months_contributed": 72,
+    "contributed": 54000.0,
+    "value_at_year_6": 69018.99,
+    "value_at_year_30_no_more_added": 467785.59
+  },
+  "half_payment_alternative_375_mo": {
+    "monthly": 375.0,
+    "value_20y": 220882.66,
+    "value_30y": 558884.79
+  },
+  "lump_sum_48k_at_8pct": {
+    "value_20y": 236486.53,
+    "value_30y": 524915.02
+  },
+  "summary_callouts": {
+    "10y_fv": "$137,210",
+    "10y_contributed": "$90,000",
+    "20y_fv": "$441,765",
+    "20y_contributed": "$180,000",
+    "30y_fv": "$1,117,770",
+    "30y_contributed": "$270,000",
+    "30y_gains": "$847,770",
+    "one_car_30y": "$467,786",
+    "car_resale_6y": "$21,600",
+    "depreciation_loss_6y": "$26,400",
+    "exact_loan_pmt_45k_6pct_72m": "$745.78"
+  }
+}

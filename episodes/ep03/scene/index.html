@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>The Wealth Desk — Ep. 03 3D Studio</title>
+  <style>
+    html, body { margin: 0; padding: 0; overflow: hidden; background: #090d16; width: 1280px; height: 720px; }
+    #wrap { position: relative; width: 1280px; height: 720px; }
+    canvas { position: absolute; top: 0; left: 0; width: 1280px; height: 720px; display: block; }
+  </style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="gl" width="1280" height="720"></canvas>
+    <canvas id="hud" width="1280" height="720"></canvas>
+  </div>
+  <script type="module">
+    import * as THREE from '../node_modules/three/build/three.module.js';
+    import { buildStudio } from './studio.js';
+    import { buildCharacters } from './characters.js';
+    import { updateHUD } from './hud.js';
+    import { GoldCoinPhysics } from './physics.js';
+
+    const W = 1280, H = 720;
+    const glCanvas = document.getElementById('gl');
+    const hudCanvas = document.getElementById('hud');
+    const hudCtx = hudCanvas.getContext('2d');
+
+    const renderer = new THREE.WebGLRenderer({ canvas: glCanvas, antialias: true, preserveDrawingBuffer: true });
+    renderer.setSize(W, H, false);
+    renderer.setPixelRatio(1);
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.12;
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x0b0f1a);
+    scene.fog = new THREE.FogExp2(0x0b0f1a, 0.032);
+
+    const camera = new THREE.PerspectiveCamera(42, W / H, 0.1, 60);
+    camera.position.set(0, 1.98, 5.75);
+    camera.lookAt(0, 1.62, -0.8);
+
+    // Rich broadcast studio three-point lighting
+    const hemi = new THREE.HemisphereLight(0xdbeafe, 0x3b2a1e, 0.72);
+    scene.add(hemi);
+
+    const key = new THREE.DirectionalLight(0xfff1d6, 1.45);
+    key.position.set(3.2, 5.4, 5.6);
+    key.castShadow = true;
+    key.shadow.mapSize.set(1024, 1024);
+    key.shadow.camera.near = 1;
+    key.shadow.camera.far = 16;
+    key.shadow.camera.left = -6;
+    key.shadow.camera.right = 6;
+    key.shadow.camera.top = 5;
+    key.shadow.camera.bottom = -2;
+    key.shadow.bias = -0.0005;
+    scene.add(key);
+
+    const fill = new THREE.DirectionalLight(0x93c5fd, 0.55);
+    fill.position.set(-4.5, 3.2, 4.0);
+    scene.add(fill);
+
+    const rim = new THREE.DirectionalLight(0x34d399, 0.42);
+    rim.position.set(0.8, 3.5, -2.5);
+    scene.add(rim);
+
+    const timeline = await fetch('../timeline.json').then((r) => r.json());
+    const financeData = await fetch('../finance_data.json').then((r) => r.json());
+    const studio = buildStudio(scene, financeData);
+    const chars = buildCharacters(scene);
+    const coinSim = new GoldCoinPhysics(0.78, 1.42, 0.98);
+
+    const HOST_ORDER = ['maya', 'aarav', 'elena', 'vikram'];
+
+    // Smooth camera presets for every beat (keeping ENTIRE OLED border inside frame!)
+    const CAM_PRESETS = {
+      wide:       { pos: [0.0, 2.02, 5.95],   look: [0.0, 1.68, -0.75] },
+      wide_push:  { pos: [0.0, 2.06, 5.55],   look: [0.0, 1.82, -1.00] },
+      maya_cu:    { pos: [-0.85, 1.98, 5.50], look: [-0.45, 1.68, -0.70] },
+      aarav_cu:   { pos: [-0.30, 2.00, 5.50], look: [-0.15, 1.72, -0.80] },
+      elena_cu:   { pos: [0.30, 2.00, 5.50],  look: [0.15, 1.72, -0.80] },
+      vikram_cu:  { pos: [0.85, 1.98, 5.45],  look: [0.45, 1.66, -0.65] },
+      cta_direct: { pos: [-0.25, 1.96, 5.45], look: [-0.12, 1.72, -0.80] },
+    };
+
+    function lerp3(a, b, k) {
+      return [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
+    }
+
+    function getActiveSegment(t) {
+      for (const s of timeline.segments) {
+        if (t >= s.start && t <= s.end + 0.16) return s;
+      }
+      // Keep last screen mode alive between pauses
+      let last = timeline.segments[0];
+      for (const s of timeline.segments) {
+        if (t >= s.start) last = s;
+      }
+      return t < timeline.segments[0].start ? null : last;
+    }
+
+    window.renderFrame = function (frameIdx) {
+      const fps = timeline.fps || 24;
+      const t = frameIdx / fps;
+      const seg = getActiveSegment(t);
+      const isSpeakingNow = seg && t >= seg.start && t <= seg.end;
+      const screenMode = seg ? seg.screen_mode : 'hook';
+      const activeSpk = isSpeakingNow ? seg.speaker : null;
+      const activeIdx = activeSpk ? HOST_ORDER.indexOf(activeSpk) : -1;
+      const activeCol = seg ? seg.color : '#34d399';
+      const emotion = seg ? seg.emotion : 'warm';
+      const segProg = seg ? Math.max(0, Math.min(1, (t - seg.start) / Math.max(0.4, (seg.end - seg.start) * 0.55))) : 0;
+
+      const rmsByHost = {};
+      HOST_ORDER.forEach((id) => {
+        const arr = timeline.lipsync[id] || [];
+        rmsByHost[id] = arr[Math.min(arr.length - 1, Math.max(0, frameIdx))] || 0;
+      });
+      const activeRms = activeSpk ? rmsByHost[activeSpk] : 0;
+
+      // Subtle camera glide
+      const presetKey = seg ? (seg.camera || 'wide') : 'wide';
+      const preset = CAM_PRESETS[presetKey] || CAM_PRESETS.wide;
+      const driftX = Math.sin(t * 0.35) * 0.08;
+      const driftY = Math.cos(t * 0.28) * 0.03;
+      if (seg && t - seg.start < 1.1) {
+        const prevIdx = Math.max(0, timeline.segments.indexOf(seg) - 1);
+        const prevPreset = CAM_PRESETS[timeline.segments[prevIdx]?.camera || 'wide'] || CAM_PRESETS.wide;
+        const k = 1 - Math.pow(1 - Math.max(0, (t - seg.start) / 1.1), 3);
+        const p = lerp3(prevPreset.pos, preset.pos, k);
+        const l = lerp3(prevPreset.look, preset.look, k);
+        camera.position.set(p[0] + driftX, p[1] + driftY, p[2]);
+        camera.lookAt(l[0], l[1], l[2]);
+      } else {
+        camera.position.set(preset.pos[0] + driftX, preset.pos[1] + driftY, preset.pos[2]);
+        camera.lookAt(preset.look[0], preset.look[1], preset.look[2]);
+      }
+
+      const coinState = coinSim.simulateAt(t, timeline.events?.coin_drop_time);
+      studio.update(t, activeIdx, activeCol, activeRms, screenMode, segProg, coinState);
+      chars.update(t, activeSpk, emotion, rmsByHost, Boolean(seg && seg.cta && t >= seg.start && t <= seg.end));
+      renderer.render(scene, camera);
+
+      updateHUD(hudCtx, W, H, t, timeline, isSpeakingNow ? seg : null, activeRms);
+      return true;
+    };
+
+    window.getTotalFrames = () => timeline.total_frames;
+    window.sceneReady = true;
+    window.renderFrame(20);
+  </script>
+</body>
+</html>
