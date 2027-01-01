@@ -1,0 +1,250 @@
+{
+  "episode": "Short 02",
+  "title": "Got a $3,000 Raise? Do THIS Before Spending a Dollar",
+  "raise_monthly": 3000.0,
+  "raise_annual": 36000.0,
+  "annual_rate": 0.08,
+  "compounding": "monthly_end_of_period",
+  "creep_path": {
+    "leaks": {
+      "rent_upgrade": 1200.0,
+      "car_upgrade": 750.0,
+      "dining_upgrades": 550.0
+    },
+    "spent_monthly": 2500.0,
+    "invested_monthly": 500.0,
+    "spent_pct": 83.3
+  },
+  "rule_50_path": {
+    "fun_monthly": 1500.0,
+    "invested_monthly": 1500.0,
+    "split_pct": 50.0
+  },
+  "horizons": {
+    "10y": {
+      "years": 10,
+      "creep_invested_total": 60000.0,
+      "creep_fv": 92082.84,
+      "creep_fv_round": 92083,
+      "rule_invested_total": 180000.0,
+      "rule_fv": 276248.51,
+      "rule_fv_round": 276249,
+      "gap": 184165.68,
+      "gap_round": 184166,
+      "rule_growth_only": 96248.51,
+      "rule_growth_pct": 34.8
+    },
+    "15y": {
+      "years": 15,
+      "creep_invested_total": 90000.0,
+      "creep_fv": 174172.57,
+      "creep_fv_round": 174173,
+      "rule_invested_total": 270000.0,
+      "rule_fv": 522517.71,
+      "rule_fv_round": 522518,
+      "gap": 348345.14,
+      "gap_round": 348345,
+      "rule_growth_only": 252517.71,
+      "rule_growth_pct": 48.3
+    },
+    "20y": {
+      "years": 20,
+      "creep_invested_total": 120000.0,
+      "creep_fv": 296473.61,
+      "creep_fv_round": 296474,
+      "rule_invested_total": 360000.0,
+      "rule_fv": 889420.83,
+      "rule_fv_round": 889421,
+      "gap": 592947.22,
+      "gap_round": 592947,
+      "rule_growth_only": 529420.83,
+      "rule_growth_pct": 59.5
+    },
+    "25y": {
+      "years": 25,
+      "creep_invested_total": 150000.0,
+      "creep_fv": 478683.29,
+      "creep_fv_round": 478683,
+      "rule_invested_total": 450000.0,
+      "rule_fv": 1436049.86,
+      "rule_fv_round": 1436050,
+      "gap": 957366.57,
+      "gap_round": 957367,
+      "rule_growth_only": 986049.86,
+      "rule_growth_pct": 68.7
+    },
+    "30y": {
+      "years": 30,
+      "creep_invested_total": 180000.0,
+      "creep_fv": 750147.59,
+      "creep_fv_round": 750148,
+      "rule_invested_total": 540000.0,
+      "rule_fv": 2250442.77,
+      "rule_fv_round": 2250443,
+      "gap": 1500295.18,
+      "gap_round": 1500295,
+      "rule_growth_only": 1710442.77,
+      "rule_growth_pct": 76.0
+    }
+  },
+  "curve_0_25": [
+    {
+      "year": 0,
+      "creep_fv": 0.0,
+      "rule_fv": 0.0,
+      "rule_contrib": 0.0
+    },
+    {
+      "year": 1,
+      "creep_fv": 6266.46,
+      "rule_fv": 18799.39,
+      "rule_contrib": 18000.0
+    },
+    {
+      "year": 2,
+      "creep_fv": 13053.04,
+      "rule_fv": 39159.12,
+      "rule_contrib": 36000.0
+    },
+    {
+      "year": 3,
+      "creep_fv": 20402.9,
+      "rule_fv": 61208.69,
+      "rule_contrib": 54000.0
+    },
+    {
+      "year": 4,
+      "creep_fv": 28362.79,
+      "rule_fv": 85088.37,
+      "rule_contrib": 72000.0
+    },
+    {
+      "year": 5,
+      "creep_fv": 36983.35,
+      "rule_fv": 110950.05,
+      "rule_contrib": 90000.0
+    },
+    {
+      "year": 6,
+      "creep_fv": 46319.41,
+      "rule_fv": 138958.24,
+      "rule_contrib": 108000.0
+    },
+    {
+      "year": 7,
+      "creep_fv": 56430.36,
+      "rule_fv": 169291.09,
+      "rule_contrib": 126000.0
+    },
+    {
+      "year": 8,
+      "creep_fv": 67380.52,
+      "rule_fv": 202141.56,
+      "rule_contrib": 144000.0
+    },
+    {
+      "year": 9,
+      "creep_fv": 79239.53,
+      "rule_fv": 237718.6,
+      "rule_contrib": 162000.0
+    },
+    {
+      "year": 10,
+      "creep_fv": 92082.84,
+      "rule_fv": 276248.51,
+      "rule_contrib": 180000.0
+    },
+    {
+      "year": 11,
+      "creep_fv": 105992.13,
+      "rule_fv": 317976.39,
+      "rule_contrib": 198000.0
+    },
+    {
+      "year": 12,
+      "creep_fv": 121055.89,
+      "rule_fv": 363167.66,
+      "rule_contrib": 216000.0
+    },
+    {
+      "year": 13,
+      "creep_fv": 137369.93,
+      "rule_fv": 412109.79,
+      "rule_contrib": 234000.0
+    },
+    {
+      "year": 14,
+      "creep_fv": 155038.03,
+      "rule_fv": 465114.09,
+      "rule_contrib": 252000.0
+    },
+    {
+      "year": 15,
+      "creep_fv": 174172.57,
+      "rule_fv": 522517.71,
+      "rule_contrib": 270000.0
+    },
+    {
+      "year": 16,
+      "creep_fv": 194895.27,
+      "rule_fv": 584685.82,
+      "rule_contrib": 288000.0
+    },
+    {
+      "year": 17,
+      "creep_fv": 217337.95,
+      "rule_fv": 652013.84,
+      "rule_contrib": 306000.0
+    },
+    {
+      "year": 18,
+      "creep_fv": 241643.35,
+      "rule_fv": 724930.05,
+      "rule_contrib": 324000.0
+    },
+    {
+      "year": 19,
+      "creep_fv": 267966.09,
+      "rule_fv": 803898.28,
+      "rule_contrib": 342000.0
+    },
+    {
+      "year": 20,
+      "creep_fv": 296473.61,
+      "rule_fv": 889420.83,
+      "rule_contrib": 360000.0
+    },
+    {
+      "year": 21,
+      "creep_fv": 327347.24,
+      "rule_fv": 982041.71,
+      "rule_contrib": 378000.0
+    },
+    {
+      "year": 22,
+      "creep_fv": 360783.36,
+      "rule_fv": 1082350.07,
+      "rule_contrib": 396000.0
+    },
+    {
+      "year": 23,
+      "creep_fv": 396994.66,
+      "rule_fv": 1190983.98,
+      "rule_contrib": 414000.0
+    },
+    {
+      "year": 24,
+      "creep_fv": 436211.48,
+      "rule_fv": 1308634.45,
+      "rule_contrib": 432000.0
+    },
+    {
+      "year": 25,
+      "creep_fv": 478683.29,
+      "rule_fv": 1436049.86,
+      "rule_contrib": 450000.0
+    }
+  ],
+  "ratio_rule_to_creep": 3.0,
+  "all_3k_fv_25y": 2872099.71
+}
