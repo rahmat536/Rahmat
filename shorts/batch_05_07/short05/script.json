@@ -1,0 +1,46 @@
+[
+  {
+    "id": "s05_01",
+    "speaker": "aarav",
+    "plate": "plate1.jpg",
+    "kb": [1.02, 1.12, 0.0, 0.03],
+    "card": "hook",
+    "flash": "crimson",
+    "sfx": "boom",
+    "pause_after": 0.18,
+    "text": "If your portfolio drops fifty percent and then gains fifty percent, you are NOT back to even."
+  },
+  {
+    "id": "s05_02",
+    "speaker": "maya",
+    "plate": "plate1.jpg",
+    "kb": [1.14, 1.04, 0.02, -0.02],
+    "card": "myth_check",
+    "sfx": "whoosh",
+    "pause_after": 0.18,
+    "text": "Watch the math on ten grand. Lose fifty percent — you're down to five thousand. Gain fifty percent back? You only reach seven thousand five hundred. Still down twenty-five percent."
+  },
+  {
+    "id": "s05_03",
+    "speaker": "aarav",
+    "plate": "plate2.jpg",
+    "kb": [1.02, 1.14, 0.0, -0.03],
+    "card": "asymmetry",
+    "flash": "crimson",
+    "sfx": "boom",
+    "pause_after": 0.18,
+    "text": "Every loss demands a bigger climb. Down ten percent needs plus eleven. Down fifty percent needs plus one hundred. Down ninety percent? You need nine hundred percent just to survive."
+  },
+  {
+    "id": "s05_04",
+    "speaker": "maya",
+    "plate": "plate3.jpg",
+    "kb": [1.03, 1.11, -0.01, -0.02],
+    "card": "verdict",
+    "flash": "gold",
+    "sfx": "chime",
+    "cta": true,
+    "pause_after": 0.45,
+    "text": "Amateurs chase huge gains. Pros protect the downside first. Subscribe to The Wealth Desk for real trading math every week."
+  }
+]

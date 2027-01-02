@@ -1,0 +1,547 @@
+{
+  "short_id": "short07",
+  "fps": 24,
+  "duration": 36.774,
+  "total_frames": 883,
+  "subscribe_time": 33.309,
+  "segments": [
+    {
+      "id": "s07_01",
+      "speaker": "elena",
+      "plate": "plate1.jpg",
+      "kb": [
+        1.02,
+        1.14,
+        0.0,
+        0.02
+      ],
+      "card": "hook",
+      "flash": "gold",
+      "sfx": "chime",
+      "pause_after": 0.18,
+      "text": "One million dollars cash today \u2014 or a single penny that doubles every day for thirty days?",
+      "name": "ELENA",
+      "color": "#fb923c",
+      "start": 0.22,
+      "end": 5.208,
+      "words": [
+        {
+          "word": "One",
+          "start": 0.22,
+          "end": 0.426
+        },
+        {
+          "word": "million",
+          "start": 0.413,
+          "end": 0.757
+        },
+        {
+          "word": "dollars",
+          "start": 0.768,
+          "end": 1.124
+        },
+        {
+          "word": "cash",
+          "start": 1.135,
+          "end": 1.433
+        },
+        {
+          "word": "today",
+          "start": 1.445,
+          "end": 1.835
+        },
+        {
+          "word": "or",
+          "start": 2.236,
+          "end": 2.351
+        },
+        {
+          "word": "a",
+          "start": 2.362,
+          "end": 2.42
+        },
+        {
+          "word": "single",
+          "start": 2.431,
+          "end": 2.741
+        },
+        {
+          "word": "penny",
+          "start": 2.752,
+          "end": 3.085
+        },
+        {
+          "word": "that",
+          "start": 3.096,
+          "end": 3.28
+        },
+        {
+          "word": "doubles",
+          "start": 3.291,
+          "end": 3.658
+        },
+        {
+          "word": "every",
+          "start": 3.67,
+          "end": 3.922
+        },
+        {
+          "word": "day",
+          "start": 3.933,
+          "end": 4.14
+        },
+        {
+          "word": "for",
+          "start": 4.151,
+          "end": 4.289
+        },
+        {
+          "word": "thirty",
+          "start": 4.3,
+          "end": 4.599
+        },
+        {
+          "word": "days",
+          "start": 4.61,
+          "end": 5.126
+        }
+      ]
+    },
+    {
+      "id": "s07_02",
+      "speaker": "maya",
+      "plate": "plate1.jpg",
+      "kb": [
+        1.14,
+        1.03,
+        -0.02,
+        -0.02
+      ],
+      "card": "slow_start",
+      "sfx": "whoosh",
+      "pause_after": 0.18,
+      "text": "At first, the penny feels like a joke. Day ten? Five dollars twelve. Day twenty? Just five thousand two hundred forty-three. Most people quit right here.",
+      "name": "MAYA",
+      "color": "#34d399",
+      "start": 5.388,
+      "end": 15.528,
+      "words": [
+        {
+          "word": "At",
+          "start": 5.388,
+          "end": 5.489
+        },
+        {
+          "word": "first",
+          "start": 5.467,
+          "end": 5.963
+        },
+        {
+          "word": "the",
+          "start": 6.131,
+          "end": 6.233
+        },
+        {
+          "word": "penny",
+          "start": 6.233,
+          "end": 6.537
+        },
+        {
+          "word": "feels",
+          "start": 6.548,
+          "end": 6.863
+        },
+        {
+          "word": "like",
+          "start": 6.875,
+          "end": 6.987
+        },
+        {
+          "word": "a",
+          "start": 6.999,
+          "end": 7.049
+        },
+        {
+          "word": "joke",
+          "start": 7.055,
+          "end": 7.494
+        },
+        {
+          "word": "Day",
+          "start": 7.832,
+          "end": 7.978
+        },
+        {
+          "word": "ten",
+          "start": 7.99,
+          "end": 8.361
+        },
+        {
+          "word": "Five",
+          "start": 8.778,
+          "end": 9.026
+        },
+        {
+          "word": "dollars",
+          "start": 9.037,
+          "end": 9.386
+        },
+        {
+          "word": "twelve",
+          "start": 9.397,
+          "end": 9.836
+        },
+        {
+          "word": "Day",
+          "start": 10.185,
+          "end": 10.388
+        },
+        {
+          "word": "twenty",
+          "start": 10.399,
+          "end": 10.839
+        },
+        {
+          "word": "Just",
+          "start": 11.154,
+          "end": 11.469
+        },
+        {
+          "word": "five",
+          "start": 11.481,
+          "end": 11.706
+        },
+        {
+          "word": "thousand",
+          "start": 11.717,
+          "end": 12.213
+        },
+        {
+          "word": "two",
+          "start": 12.483,
+          "end": 12.742
+        },
+        {
+          "word": "hundred",
+          "start": 12.753,
+          "end": 13.113
+        },
+        {
+          "word": "forty-three",
+          "start": 13.125,
+          "end": 13.733
+        },
+        {
+          "word": "Most",
+          "start": 14.051,
+          "end": 14.355
+        },
+        {
+          "word": "people",
+          "start": 14.366,
+          "end": 14.614
+        },
+        {
+          "word": "quit",
+          "start": 14.625,
+          "end": 14.873
+        },
+        {
+          "word": "right",
+          "start": 14.884,
+          "end": 15.042
+        },
+        {
+          "word": "here",
+          "start": 15.053,
+          "end": 15.447
+        }
+      ]
+    },
+    {
+      "id": "s07_03",
+      "speaker": "vikram",
+      "plate": "plate2.jpg",
+      "kb": [
+        1.02,
+        1.16,
+        0.0,
+        -0.04
+      ],
+      "card": "explosion",
+      "flash": "gold",
+      "sfx": "boom",
+      "pause_after": 0.18,
+      "text": "Then exponential growth detonates. Day twenty-seven is six hundred seventy-one grand \u2014 still behind. Day twenty-eight passes a million. And by day thirty? Five million three hundred sixty-eight thousand dollars.",
+      "name": "VIKRAM",
+      "color": "#fbbf24",
+      "start": 15.708,
+      "end": 29.095,
+      "words": [
+        {
+          "word": "Then",
+          "start": 15.708,
+          "end": 15.955
+        },
+        {
+          "word": "exponential",
+          "start": 15.956,
+          "end": 16.652
+        },
+        {
+          "word": "growth",
+          "start": 16.663,
+          "end": 17.064
+        },
+        {
+          "word": "detonates",
+          "start": 17.076,
+          "end": 17.748
+        },
+        {
+          "word": "Day",
+          "start": 18.126,
+          "end": 18.303
+        },
+        {
+          "word": "twenty-seven",
+          "start": 18.314,
+          "end": 19.01
+        },
+        {
+          "word": "is",
+          "start": 19.022,
+          "end": 19.199
+        },
+        {
+          "word": "six",
+          "start": 19.211,
+          "end": 19.458
+        },
+        {
+          "word": "hundred",
+          "start": 19.47,
+          "end": 19.729
+        },
+        {
+          "word": "seventy-one",
+          "start": 19.741,
+          "end": 20.331
+        },
+        {
+          "word": "grand",
+          "start": 20.343,
+          "end": 20.779
+        },
+        {
+          "word": "still",
+          "start": 21.31,
+          "end": 21.64
+        },
+        {
+          "word": "behind",
+          "start": 21.652,
+          "end": 22.206
+        },
+        {
+          "word": "Day",
+          "start": 22.56,
+          "end": 22.748
+        },
+        {
+          "word": "twenty-eight",
+          "start": 22.76,
+          "end": 23.291
+        },
+        {
+          "word": "passes",
+          "start": 23.303,
+          "end": 23.739
+        },
+        {
+          "word": "a",
+          "start": 23.751,
+          "end": 23.81
+        },
+        {
+          "word": "million",
+          "start": 23.821,
+          "end": 24.34
+        },
+        {
+          "word": "And",
+          "start": 24.718,
+          "end": 24.824
+        },
+        {
+          "word": "by",
+          "start": 24.836,
+          "end": 25.071
+        },
+        {
+          "word": "day",
+          "start": 25.083,
+          "end": 25.343
+        },
+        {
+          "word": "thirty",
+          "start": 25.354,
+          "end": 25.826
+        },
+        {
+          "word": "Five",
+          "start": 26.203,
+          "end": 26.557
+        },
+        {
+          "word": "million",
+          "start": 26.569,
+          "end": 26.958
+        },
+        {
+          "word": "three",
+          "start": 26.97,
+          "end": 27.206
+        },
+        {
+          "word": "hundred",
+          "start": 27.218,
+          "end": 27.595
+        },
+        {
+          "word": "sixty-eight",
+          "start": 27.607,
+          "end": 28.161
+        },
+        {
+          "word": "thousand",
+          "start": 28.173,
+          "end": 28.527
+        },
+        {
+          "word": "dollars",
+          "start": 28.538,
+          "end": 29.045
+        }
+      ]
+    },
+    {
+      "id": "s07_04",
+      "speaker": "elena",
+      "plate": "plate3.jpg",
+      "kb": [
+        1.02,
+        1.1,
+        0.0,
+        -0.02
+      ],
+      "card": "verdict",
+      "flash": "gold",
+      "sfx": "chime",
+      "cta": true,
+      "pause_after": 0.45,
+      "text": "Your brain thinks in straight lines. Wealth compounds in curves. Subscribe to The Wealth Desk for weekly money math.",
+      "name": "ELENA",
+      "color": "#fb923c",
+      "start": 29.275,
+      "end": 35.974,
+      "words": [
+        {
+          "word": "Your",
+          "start": 29.275,
+          "end": 29.39
+        },
+        {
+          "word": "brain",
+          "start": 29.375,
+          "end": 29.662
+        },
+        {
+          "word": "thinks",
+          "start": 29.674,
+          "end": 29.995
+        },
+        {
+          "word": "in",
+          "start": 30.006,
+          "end": 30.132
+        },
+        {
+          "word": "straight",
+          "start": 30.144,
+          "end": 30.465
+        },
+        {
+          "word": "lines",
+          "start": 30.476,
+          "end": 30.992
+        },
+        {
+          "word": "Wealth",
+          "start": 31.371,
+          "end": 31.623
+        },
+        {
+          "word": "compounds",
+          "start": 31.635,
+          "end": 32.208
+        },
+        {
+          "word": "in",
+          "start": 32.219,
+          "end": 32.334
+        },
+        {
+          "word": "curves",
+          "start": 32.346,
+          "end": 32.942
+        },
+        {
+          "word": "Subscribe",
+          "start": 33.309,
+          "end": 33.859
+        },
+        {
+          "word": "to",
+          "start": 33.871,
+          "end": 33.963
+        },
+        {
+          "word": "The",
+          "start": 33.974,
+          "end": 34.077
+        },
+        {
+          "word": "Wealth",
+          "start": 34.089,
+          "end": 34.364
+        },
+        {
+          "word": "Desk",
+          "start": 34.375,
+          "end": 34.696
+        },
+        {
+          "word": "for",
+          "start": 34.708,
+          "end": 34.857
+        },
+        {
+          "word": "weekly",
+          "start": 34.869,
+          "end": 35.178
+        },
+        {
+          "word": "money",
+          "start": 35.19,
+          "end": 35.442
+        },
+        {
+          "word": "math",
+          "start": 35.453,
+          "end": 35.889
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "episode": "Short 05",
+  "title": "The 50% Loss Trap \u2014 Why Losing 50% Needs +100% Just to Break Even #shorts",
+  "starting_portfolio": 10000.0,
+  "lose_50_then_gain_50": {
+    "after_drop_50": 5000.0,
+    "after_gain_50": 7500.0,
+    "still_down_pct": 25.0,
+    "still_down_dollars": 2500.0
+  },
+  "asymmetry_table": [
+    {
+      "loss_pct": 10,
+      "remaining_on_10k": 9000.0,
+      "gain_needed_pct": 11.1
+    },
+    {
+      "loss_pct": 20,
+      "remaining_on_10k": 8000.0,
+      "gain_needed_pct": 25.0
+    },
+    {
+      "loss_pct": 30,
+      "remaining_on_10k": 7000.0,
+      "gain_needed_pct": 42.9
+    },
+    {
+      "loss_pct": 50,
+      "remaining_on_10k": 5000.0,
+      "gain_needed_pct": 100.0
+    },
+    {
+      "loss_pct": 75,
+      "remaining_on_10k": 2500.0,
+      "gain_needed_pct": 300.0
+    },
+    {
+      "loss_pct": 90,
+      "remaining_on_10k": 1000.0,
+      "gain_needed_pct": 900.0
+    }
+  ],
+  "disclaimer": "Pure mathematical illustration of percentage asymmetry; excludes taxes, fees, and dividends. Educational only, not financial or trading advice."
+}

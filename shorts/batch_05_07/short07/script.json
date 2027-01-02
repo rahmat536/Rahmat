@@ -1,0 +1,46 @@
+[
+  {
+    "id": "s07_01",
+    "speaker": "elena",
+    "plate": "plate1.jpg",
+    "kb": [1.02, 1.14, 0.0, 0.02],
+    "card": "hook",
+    "flash": "gold",
+    "sfx": "chime",
+    "pause_after": 0.18,
+    "text": "One million dollars cash today — or a single penny that doubles every day for thirty days?"
+  },
+  {
+    "id": "s07_02",
+    "speaker": "maya",
+    "plate": "plate1.jpg",
+    "kb": [1.14, 1.03, -0.02, -0.02],
+    "card": "slow_start",
+    "sfx": "whoosh",
+    "pause_after": 0.18,
+    "text": "At first, the penny feels like a joke. Day ten? Five dollars twelve. Day twenty? Just five thousand two hundred forty-three. Most people quit right here."
+  },
+  {
+    "id": "s07_03",
+    "speaker": "vikram",
+    "plate": "plate2.jpg",
+    "kb": [1.02, 1.16, 0.0, -0.04],
+    "card": "explosion",
+    "flash": "gold",
+    "sfx": "boom",
+    "pause_after": 0.18,
+    "text": "Then exponential growth detonates. Day twenty-seven is six hundred seventy-one grand — still behind. Day twenty-eight passes a million. And by day thirty? Five million three hundred sixty-eight thousand dollars."
+  },
+  {
+    "id": "s07_04",
+    "speaker": "elena",
+    "plate": "plate3.jpg",
+    "kb": [1.02, 1.10, 0.0, -0.02],
+    "card": "verdict",
+    "flash": "gold",
+    "sfx": "chime",
+    "cta": true,
+    "pause_after": 0.45,
+    "text": "Your brain thinks in straight lines. Wealth compounds in curves. Subscribe to The Wealth Desk for weekly money math."
+  }
+]
