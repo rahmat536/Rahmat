@@ -1,0 +1,181 @@
+{
+  "total_duration": 1526.376,
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "Friday, 7:40 PM",
+      "start": 0.35,
+      "end": 148.334,
+      "duration": 147.984,
+      "plate_seq": [
+        "steakhouse",
+        "steakhouse_derek_cu",
+        "phone_reveal"
+      ]
+    },
+    {
+      "id": "ch02",
+      "title": "May 2010",
+      "start": 149.084,
+      "end": 243.812,
+      "duration": 94.728,
+      "plate_seq": [
+        "apartment_2010",
+        "cubicle_2010"
+      ]
+    },
+    {
+      "id": "ch03",
+      "title": "The One Checkbox",
+      "start": 244.562,
+      "end": 341.378,
+      "duration": 96.816,
+      "plate_seq": [
+        "hr_checkbox",
+        "paycheck_split"
+      ]
+    },
+    {
+      "id": "ch04",
+      "title": "The Empty Driveway",
+      "start": 342.128,
+      "end": 426.128,
+      "duration": 84.0,
+      "plate_seq": [
+        "honda_rule_card",
+        "cash_transfer_card"
+      ]
+    },
+    {
+      "id": "ch05",
+      "title": "Two Tax Buckets",
+      "start": 426.878,
+      "end": 532.79,
+      "duration": 105.912,
+      "plate_seq": [
+        "tax_jars",
+        "hsa_vault_card"
+      ]
+    },
+    {
+      "id": "ch06",
+      "title": "The First $100K",
+      "start": 533.54,
+      "end": 624.236,
+      "duration": 90.696,
+      "plate_seq": [
+        "first_100k_card",
+        "tax_jars"
+      ]
+    },
+    {
+      "id": "ch07",
+      "title": "The Quiet Years",
+      "start": 624.986,
+      "end": 721.418,
+      "duration": 96.432,
+      "plate_seq": [
+        "quiet_years_chart",
+        "apartment_2010"
+      ]
+    },
+    {
+      "id": "ch08",
+      "title": "The $575 Lesson",
+      "start": 722.168,
+      "end": 812.384,
+      "duration": 90.216,
+      "plate_seq": [
+        "mistake_fee_card",
+        "hr_checkbox"
+      ]
+    },
+    {
+      "id": "ch09",
+      "title": "March 2020",
+      "start": 813.134,
+      "end": 907.55,
+      "duration": 94.416,
+      "plate_seq": [
+        "march_2020_card",
+        "apartment_2010"
+      ]
+    },
+    {
+      "id": "ch10",
+      "title": "The Showroom Temptation",
+      "start": 908.3,
+      "end": 982.964,
+      "duration": 74.664,
+      "plate_seq": [
+        "honda_rule_card",
+        "steakhouse_derek_cu"
+      ]
+    },
+    {
+      "id": "ch11",
+      "title": "The 2022 Drop",
+      "start": 983.714,
+      "end": 1052.81,
+      "duration": 69.096,
+      "plate_seq": [
+        "march_2020_card",
+        "quiet_years_chart"
+      ]
+    },
+    {
+      "id": "ch12",
+      "title": "The Numbers Turn",
+      "start": 1053.56,
+      "end": 1184.864,
+      "duration": 131.304,
+      "plate_seq": [
+        "compounding_curve_card",
+        "phone_reveal"
+      ]
+    },
+    {
+      "id": "ch13",
+      "title": "Derek's Lease Math",
+      "start": 1185.614,
+      "end": 1268.558,
+      "duration": 82.944,
+      "plate_seq": [
+        "bmw_vs_honda_card",
+        "steakhouse_derek_cu"
+      ]
+    },
+    {
+      "id": "ch14",
+      "title": "Back at the Table",
+      "start": 1269.308,
+      "end": 1364.444,
+      "duration": 95.136,
+      "plate_seq": [
+        "steakhouse",
+        "valet_climax_card"
+      ]
+    },
+    {
+      "id": "ch15",
+      "title": "The Quiet Math",
+      "start": 1365.194,
+      "end": 1465.202,
+      "duration": 100.008,
+      "plate_seq": [
+        "quiet_math_summary_card",
+        "tax_jars"
+      ]
+    },
+    {
+      "id": "ch16",
+      "title": "The Kitchen Lamp",
+      "start": 1465.952,
+      "end": 1524.176,
+      "duration": 58.224,
+      "plate_seq": [
+        "final_kitchen_card"
+      ]
+    }
+  ]
+}
