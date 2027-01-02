@@ -1,0 +1,141 @@
+{
+  "episode": "Short 07",
+  "title": "The Penny That Doubles Every Day ($1M Today vs Day 30 = $5.37M) #shorts",
+  "lump_sum_offer": 1000000.0,
+  "key_days": {
+    "1": 0.01,
+    "10": 5.12,
+    "15": 163.84,
+    "20": 5242.88,
+    "25": 167772.16,
+    "27": 671088.64,
+    "28": 1342177.28,
+    "29": 2684354.56,
+    "30": 5368709.12
+  },
+  "day30_value": 5368709.12,
+  "beats_1m_by": 4368709.12,
+  "days_full": [
+    {
+      "day": 1,
+      "value": 0.01
+    },
+    {
+      "day": 2,
+      "value": 0.02
+    },
+    {
+      "day": 3,
+      "value": 0.04
+    },
+    {
+      "day": 4,
+      "value": 0.08
+    },
+    {
+      "day": 5,
+      "value": 0.16
+    },
+    {
+      "day": 6,
+      "value": 0.32
+    },
+    {
+      "day": 7,
+      "value": 0.64
+    },
+    {
+      "day": 8,
+      "value": 1.28
+    },
+    {
+      "day": 9,
+      "value": 2.56
+    },
+    {
+      "day": 10,
+      "value": 5.12
+    },
+    {
+      "day": 11,
+      "value": 10.24
+    },
+    {
+      "day": 12,
+      "value": 20.48
+    },
+    {
+      "day": 13,
+      "value": 40.96
+    },
+    {
+      "day": 14,
+      "value": 81.92
+    },
+    {
+      "day": 15,
+      "value": 163.84
+    },
+    {
+      "day": 16,
+      "value": 327.68
+    },
+    {
+      "day": 17,
+      "value": 655.36
+    },
+    {
+      "day": 18,
+      "value": 1310.72
+    },
+    {
+      "day": 19,
+      "value": 2621.44
+    },
+    {
+      "day": 20,
+      "value": 5242.88
+    },
+    {
+      "day": 21,
+      "value": 10485.76
+    },
+    {
+      "day": 22,
+      "value": 20971.52
+    },
+    {
+      "day": 23,
+      "value": 41943.04
+    },
+    {
+      "day": 24,
+      "value": 83886.08
+    },
+    {
+      "day": 25,
+      "value": 167772.16
+    },
+    {
+      "day": 26,
+      "value": 335544.32
+    },
+    {
+      "day": 27,
+      "value": 671088.64
+    },
+    {
+      "day": 28,
+      "value": 1342177.28
+    },
+    {
+      "day": 29,
+      "value": 2684354.56
+    },
+    {
+      "day": 30,
+      "value": 5368709.12
+    }
+  ],
+  "disclaimer": "Pure mathematical illustration of exponential doubling (0.01 \u00d7 2^(day-1)) \u2014 not an investment product or guaranteed return. Educational only, not financial advice."
+}

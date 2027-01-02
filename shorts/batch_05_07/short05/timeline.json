@@ -1,0 +1,577 @@
+{
+  "short_id": "short05",
+  "fps": 24,
+  "duration": 36.777,
+  "total_frames": 883,
+  "subscribe_time": 32.865,
+  "segments": [
+    {
+      "id": "s05_01",
+      "speaker": "aarav",
+      "plate": "plate1.jpg",
+      "kb": [
+        1.02,
+        1.12,
+        0.0,
+        0.03
+      ],
+      "card": "hook",
+      "flash": "crimson",
+      "sfx": "boom",
+      "pause_after": 0.18,
+      "text": "If your portfolio drops fifty percent and then gains fifty percent, you are NOT back to even.",
+      "name": "AARAV",
+      "color": "#60a5fa",
+      "start": 0.22,
+      "end": 5.082,
+      "words": [
+        {
+          "word": "If",
+          "start": 0.22,
+          "end": 0.379
+        },
+        {
+          "word": "your",
+          "start": 0.332,
+          "end": 0.48
+        },
+        {
+          "word": "portfolio",
+          "start": 0.491,
+          "end": 1.06
+        },
+        {
+          "word": "drops",
+          "start": 1.071,
+          "end": 1.435
+        },
+        {
+          "word": "fifty",
+          "start": 1.446,
+          "end": 1.73
+        },
+        {
+          "word": "percent",
+          "start": 1.741,
+          "end": 2.196
+        },
+        {
+          "word": "and",
+          "start": 2.207,
+          "end": 2.298
+        },
+        {
+          "word": "then",
+          "start": 2.31,
+          "end": 2.514
+        },
+        {
+          "word": "gains",
+          "start": 2.525,
+          "end": 2.878
+        },
+        {
+          "word": "fifty",
+          "start": 2.889,
+          "end": 3.173
+        },
+        {
+          "word": "percent",
+          "start": 3.185,
+          "end": 3.639
+        },
+        {
+          "word": "you",
+          "start": 3.878,
+          "end": 3.98
+        },
+        {
+          "word": "are",
+          "start": 3.991,
+          "end": 4.071
+        },
+        {
+          "word": "NOT",
+          "start": 4.082,
+          "end": 4.287
+        },
+        {
+          "word": "back",
+          "start": 4.298,
+          "end": 4.503
+        },
+        {
+          "word": "to",
+          "start": 4.514,
+          "end": 4.594
+        },
+        {
+          "word": "even",
+          "start": 4.605,
+          "end": 5.003
+        }
+      ]
+    },
+    {
+      "id": "s05_02",
+      "speaker": "maya",
+      "plate": "plate1.jpg",
+      "kb": [
+        1.14,
+        1.04,
+        0.02,
+        -0.02
+      ],
+      "card": "myth_check",
+      "sfx": "whoosh",
+      "pause_after": 0.18,
+      "text": "Watch the math on ten grand. Lose fifty percent \u2014 you're down to five thousand. Gain fifty percent back? You only reach seven thousand five hundred. Still down twenty-five percent.",
+      "name": "MAYA",
+      "color": "#34d399",
+      "start": 5.262,
+      "end": 15.879,
+      "words": [
+        {
+          "word": "Watch",
+          "start": 5.262,
+          "end": 5.498
+        },
+        {
+          "word": "the",
+          "start": 5.488,
+          "end": 5.567
+        },
+        {
+          "word": "math",
+          "start": 5.578,
+          "end": 6.051
+        },
+        {
+          "word": "on",
+          "start": 6.141,
+          "end": 6.411
+        },
+        {
+          "word": "ten",
+          "start": 6.422,
+          "end": 6.67
+        },
+        {
+          "word": "grand",
+          "start": 6.682,
+          "end": 7.076
+        },
+        {
+          "word": "Lose",
+          "start": 7.413,
+          "end": 7.729
+        },
+        {
+          "word": "fifty",
+          "start": 7.74,
+          "end": 7.965
+        },
+        {
+          "word": "percent",
+          "start": 7.965,
+          "end": 8.382
+        },
+        {
+          "word": "you're",
+          "start": 8.393,
+          "end": 8.517
+        },
+        {
+          "word": "down",
+          "start": 8.528,
+          "end": 8.81
+        },
+        {
+          "word": "to",
+          "start": 8.821,
+          "end": 8.922
+        },
+        {
+          "word": "five",
+          "start": 8.934,
+          "end": 9.26
+        },
+        {
+          "word": "thousand",
+          "start": 9.272,
+          "end": 9.79
+        },
+        {
+          "word": "Gain",
+          "start": 10.15,
+          "end": 10.364
+        },
+        {
+          "word": "fifty",
+          "start": 10.375,
+          "end": 10.634
+        },
+        {
+          "word": "percent",
+          "start": 10.634,
+          "end": 10.961
+        },
+        {
+          "word": "back",
+          "start": 10.961,
+          "end": 11.287
+        },
+        {
+          "word": "You",
+          "start": 11.625,
+          "end": 11.772
+        },
+        {
+          "word": "only",
+          "start": 11.772,
+          "end": 12.064
+        },
+        {
+          "word": "reach",
+          "start": 12.076,
+          "end": 12.402
+        },
+        {
+          "word": "seven",
+          "start": 12.413,
+          "end": 12.74
+        },
+        {
+          "word": "thousand",
+          "start": 12.751,
+          "end": 13.157
+        },
+        {
+          "word": "five",
+          "start": 13.168,
+          "end": 13.382
+        },
+        {
+          "word": "hundred",
+          "start": 13.393,
+          "end": 13.799
+        },
+        {
+          "word": "Still",
+          "start": 14.125,
+          "end": 14.452
+        },
+        {
+          "word": "down",
+          "start": 14.452,
+          "end": 14.756
+        },
+        {
+          "word": "twenty-five",
+          "start": 14.767,
+          "end": 15.308
+        },
+        {
+          "word": "percent",
+          "start": 15.319,
+          "end": 15.814
+        }
+      ]
+    },
+    {
+      "id": "s05_03",
+      "speaker": "aarav",
+      "plate": "plate2.jpg",
+      "kb": [
+        1.02,
+        1.14,
+        0.0,
+        -0.03
+      ],
+      "card": "asymmetry",
+      "flash": "crimson",
+      "sfx": "boom",
+      "pause_after": 0.18,
+      "text": "Every loss demands a bigger climb. Down ten percent needs plus eleven. Down fifty percent needs plus one hundred. Down ninety percent? You need nine hundred percent just to survive.",
+      "name": "AARAV",
+      "color": "#60a5fa",
+      "start": 16.059,
+      "end": 28.485,
+      "words": [
+        {
+          "word": "Every",
+          "start": 16.059,
+          "end": 16.343
+        },
+        {
+          "word": "loss",
+          "start": 16.301,
+          "end": 16.631
+        },
+        {
+          "word": "demands",
+          "start": 16.642,
+          "end": 17.028
+        },
+        {
+          "word": "a",
+          "start": 17.04,
+          "end": 17.108
+        },
+        {
+          "word": "bigger",
+          "start": 17.119,
+          "end": 17.403
+        },
+        {
+          "word": "climb",
+          "start": 17.415,
+          "end": 17.869
+        },
+        {
+          "word": "Down",
+          "start": 18.649,
+          "end": 18.978
+        },
+        {
+          "word": "ten",
+          "start": 18.99,
+          "end": 19.206
+        },
+        {
+          "word": "percent",
+          "start": 19.217,
+          "end": 19.592
+        },
+        {
+          "word": "needs",
+          "start": 19.603,
+          "end": 19.842
+        },
+        {
+          "word": "plus",
+          "start": 19.853,
+          "end": 20.115
+        },
+        {
+          "word": "eleven",
+          "start": 20.126,
+          "end": 20.592
+        },
+        {
+          "word": "Down",
+          "start": 21.376,
+          "end": 21.683
+        },
+        {
+          "word": "fifty",
+          "start": 21.694,
+          "end": 22.012
+        },
+        {
+          "word": "percent",
+          "start": 22.024,
+          "end": 22.41
+        },
+        {
+          "word": "needs",
+          "start": 22.422,
+          "end": 22.672
+        },
+        {
+          "word": "plus",
+          "start": 22.683,
+          "end": 22.956
+        },
+        {
+          "word": "one",
+          "start": 22.967,
+          "end": 23.126
+        },
+        {
+          "word": "hundred",
+          "start": 23.137,
+          "end": 23.569
+        },
+        {
+          "word": "Down",
+          "start": 24.353,
+          "end": 24.615
+        },
+        {
+          "word": "ninety",
+          "start": 24.626,
+          "end": 24.899
+        },
+        {
+          "word": "percent",
+          "start": 24.91,
+          "end": 25.433
+        },
+        {
+          "word": "You",
+          "start": 26.217,
+          "end": 26.365
+        },
+        {
+          "word": "need",
+          "start": 26.376,
+          "end": 26.569
+        },
+        {
+          "word": "nine",
+          "start": 26.581,
+          "end": 26.819
+        },
+        {
+          "word": "hundred",
+          "start": 26.831,
+          "end": 27.069
+        },
+        {
+          "word": "percent",
+          "start": 27.081,
+          "end": 27.467
+        },
+        {
+          "word": "just",
+          "start": 27.478,
+          "end": 27.694
+        },
+        {
+          "word": "to",
+          "start": 27.706,
+          "end": 27.774
+        },
+        {
+          "word": "survive",
+          "start": 27.785,
+          "end": 28.399
+        }
+      ]
+    },
+    {
+      "id": "s05_04",
+      "speaker": "maya",
+      "plate": "plate3.jpg",
+      "kb": [
+        1.03,
+        1.11,
+        -0.01,
+        -0.02
+      ],
+      "card": "verdict",
+      "flash": "gold",
+      "sfx": "chime",
+      "cta": true,
+      "pause_after": 0.45,
+      "text": "Amateurs chase huge gains. Pros protect the downside first. Subscribe to The Wealth Desk for real trading math every week.",
+      "name": "MAYA",
+      "color": "#34d399",
+      "start": 28.665,
+      "end": 35.977,
+      "words": [
+        {
+          "word": "Amateurs",
+          "start": 28.665,
+          "end": 29.138
+        },
+        {
+          "word": "chase",
+          "start": 29.138,
+          "end": 29.475
+        },
+        {
+          "word": "huge",
+          "start": 29.487,
+          "end": 29.87
+        },
+        {
+          "word": "gains",
+          "start": 29.881,
+          "end": 30.41
+        },
+        {
+          "word": "Pros",
+          "start": 30.748,
+          "end": 31.086
+        },
+        {
+          "word": "protect",
+          "start": 31.097,
+          "end": 31.536
+        },
+        {
+          "word": "the",
+          "start": 31.547,
+          "end": 31.615
+        },
+        {
+          "word": "downside",
+          "start": 31.626,
+          "end": 32.088
+        },
+        {
+          "word": "first",
+          "start": 32.088,
+          "end": 32.527
+        },
+        {
+          "word": "Subscribe",
+          "start": 32.865,
+          "end": 33.428
+        },
+        {
+          "word": "to",
+          "start": 33.439,
+          "end": 33.507
+        },
+        {
+          "word": "The",
+          "start": 33.518,
+          "end": 33.597
+        },
+        {
+          "word": "Wealth",
+          "start": 33.608,
+          "end": 33.867
+        },
+        {
+          "word": "Desk",
+          "start": 33.879,
+          "end": 34.183
+        },
+        {
+          "word": "for",
+          "start": 34.183,
+          "end": 34.34
+        },
+        {
+          "word": "real",
+          "start": 34.351,
+          "end": 34.61
+        },
+        {
+          "word": "trading",
+          "start": 34.622,
+          "end": 34.971
+        },
+        {
+          "word": "math",
+          "start": 34.982,
+          "end": 35.264
+        },
+        {
+          "word": "every",
+          "start": 35.331,
+          "end": 35.545
+        },
+        {
+          "word": "week",
+          "start": 35.545,
+          "end": 35.894
+        }
+      ]
+    }
+  ]
+}

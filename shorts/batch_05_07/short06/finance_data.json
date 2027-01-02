@@ -1,0 +1,37 @@
+{
+  "episode": "Short 06",
+  "title": "Where Every $1,000 Goes: Poor vs Middle Class vs Wealthy Money Flow #shorts",
+  "monthly_slice": 1000,
+  "buckets": {
+    "poor_pattern": {
+      "needs_consumables": 800,
+      "high_interest_debt": 200,
+      "assets_invested": 0
+    },
+    "middle_class_pattern": {
+      "fixed_bills_upgrades": 650,
+      "car_lifestyle_loans": 250,
+      "assets_invested": 100
+    },
+    "wealthy_pattern": {
+      "assets_invested_first": 400,
+      "essential_living": 450,
+      "guilt_free_fun": 150
+    }
+  },
+  "invested_growth_8pct_monthly": {
+    "20y": {
+      "poor_pattern": 0.0,
+      "middle_class_pattern": 58902.04,
+      "wealthy_pattern": 235608.17
+    },
+    "30y": {
+      "poor_pattern": 0.0,
+      "middle_class_pattern": 149035.94,
+      "wealthy_pattern": 596143.78
+    },
+    "gap_wealthy_vs_middle_20y": 176706.13,
+    "gap_wealthy_vs_middle_30y": 447107.84
+  },
+  "disclaimer": "Illustrative cash-flow frameworks (not a judgment of real-world income constraints) assuming hypothetical 8% avg. annual return compounded monthly. Educational only, not financial advice."
+}

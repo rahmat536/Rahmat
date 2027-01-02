@@ -1,0 +1,46 @@
+[
+  {
+    "id": "s06_01",
+    "speaker": "vikram",
+    "plate": "plate1.jpg",
+    "kb": [1.02, 1.12, 0.0, 0.02],
+    "card": "hook",
+    "flash": "gold",
+    "sfx": "boom",
+    "pause_after": 0.18,
+    "text": "Watch where the exact same thousand dollars goes in three different bank accounts."
+  },
+  {
+    "id": "s06_02",
+    "speaker": "elena",
+    "plate": "plate2.jpg",
+    "kb": [1.10, 1.02, -0.02, 0.02],
+    "card": "poor_mid",
+    "sfx": "whoosh",
+    "pause_after": 0.18,
+    "text": "Pattern one drains everything — eight hundred to consumables, two hundred to high-interest debt, zero invested. Pattern two upgrades lifestyle and invests just a hundred — reaching fifty-nine grand in twenty years."
+  },
+  {
+    "id": "s06_03",
+    "speaker": "vikram",
+    "plate": "plate1.jpg",
+    "kb": [1.14, 1.04, 0.03, -0.02],
+    "card": "wealthy_pipe",
+    "flash": "emerald",
+    "sfx": "boom",
+    "pause_after": 0.18,
+    "text": "Pattern three flips the pipes. Four hundred flows straight into assets first, four fifty covers life, and one fifty is guilt-free fun. At eight percent, that builds two hundred thirty-six grand in twenty years — and five hundred ninety-six grand in thirty."
+  },
+  {
+    "id": "s06_04",
+    "speaker": "elena",
+    "plate": "plate3.jpg",
+    "kb": [1.02, 1.10, 0.0, -0.02],
+    "card": "verdict",
+    "flash": "gold",
+    "sfx": "chime",
+    "cta": true,
+    "pause_after": 0.45,
+    "text": "Same thousand dollars. Four hundred forty-seven grand more over thirty years. Change the order of your pipes — subscribe to The Wealth Desk."
+  }
+]
